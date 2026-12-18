@@ -148,9 +148,9 @@ y = 9   ##########
 
 | Задача | Какие файлы изменили | Что добавили: класс, метод, свойство, строка |
 |---|---|---|
-| 1. Тролль | | |
-| 2. Большое зелье | | |
-| 3. Счётчик убитых монстров | | |
+| 1. Тролль | `Catalog.cs`, `Levels.cs` | В классе `Catalog` добавлен метод `Troll(int x, int y)`, который возвращает `new Monster("Тролль", 'T', 18, 5, 1, 12, x, y)`. В `Levels.CreateMonsters()` добавлена строка `Catalog.Troll(4, 5),`. |
+| 2. Большое зелье | `Catalog.cs`, `Levels.cs` | В классе `Catalog` добавлен метод `BigPotion()`, который возвращает `new Item("Большое зелье", Item.Potion, 15, 9)`. В `Levels.CreateGoods()` добавлена строка `Catalog.BigPotion(),` третьей, после меча. |
+| 3. Счётчик убитых монстров | `Player.cs`, `Combat.cs`, `Renderer.cs` | В классе `Player` добавлено свойство `Kills` и метод `AddKill()`, который увеличивает `Kills` на 1. В `Combat.PlayerAttacks` в блоке `if (!monster.IsAlive)` добавлен вызов `player.AddKill();`. В `Renderer.cs` в строку состояния добавлено `" \| Убито " + player.Kills`. |
 
 ## Как выполнить
 
